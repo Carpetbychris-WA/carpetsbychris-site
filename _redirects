@@ -1,0 +1,33 @@
+# Old site addresses -> new pages (permanent)
+/about-us                 /about                         301
+/our-process              /about                         301
+/areas-we-serve           /areas                         301
+/testimonials             /about                         301
+/resources                /blog                          301
+/home                     /                              301
+/contact-us               /contact                       301
+/services                 /carpet-repair                 301
+/services/carpet-stretching   /carpet-stretching         301
+/services/carpet-repair       /carpet-repair             301
+/services/pet-odor-removal    /pet-odor-removal          301
+/services/stain-removal       /stain-removal             301
+/services/carpet-patching     /carpet-patching           301
+/services/carpet-seam-repair  /seam-repair               301
+/services/seam-repair         /seam-repair               301
+/services/pad-installation    /pad-installation          301
+/services/transition-repair   /transition-repair         301
+/services/squeaky-floor-repair /squeaky-floor-repair     301
+/services/water-damage-carpet-repair /water-damage-carpet-repair 301
+/services/carpet-installation /carpet-installation       301
+/services/*                   /carpet-repair             301
+# Old articles -> closest new page
+/understanding-carpet-seam-repair-and-safety-benefits-in-bothell-wa  /seam-repair  301
+/carpet-patching-a-cost-effective-fix-for-damage-in-mill-creek-wa    /carpet-patching  301
+/stain-removal-techniques-for-common-carpet-spills-in-edmonds-wa-homes  /stain-removal  301
+/pet-odor-removal-solutions-that-target-deep-carpet-smells-in-lynnwood-wa  /pet-odor-removal  301
+/carpet-repair-carpet-stretching-in-the-seattle-area-a-smarter-alternative-to-replacement  /blog-repair-or-replace-carpet  301
+/when-should-you-consider-carpet-repair-instead-of-replacement-in-everett-wa  /blog-repair-or-replace-carpet  301
+/how-carpet-stretching-fixes-wrinkles-and-extends-carpet-life-in-mukilteo-wa  /blog-why-is-my-carpet-wrinkling  301
+# Unrelated posts the old agency published (roofing in Maryland): gone for good
+/key-steps-for-roof-replacement-in-columbia-md   /  410
+/avoiding-common-roofing-mistakes-in-towson-md   /  410
