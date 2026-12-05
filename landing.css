@@ -286,8 +286,8 @@ h1,h2,.prf blockquote,.carehead h2{font-family:Fraunces,Georgia,serif!important;
 .meet .sig span{display:block;font:500 14px Inter,sans-serif;color:var(--mut);margin-top:4px}
 @media (max-width:900px){.pq{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.meetg{grid-template-columns:minmax(0,1fr);gap:24px}.meetg img{aspect-ratio:4/3}.pq{grid-template-columns:minmax(0,1fr)}}
-.lhero{background:linear-gradient(90deg,rgb(10 29 56/.84) 0%,rgb(10 29 56/.64) 45%,rgb(10 29 56/.5) 100%),radial-gradient(1200px 500px at 85% -10%,rgb(27 74 154/.55) 0%,transparent 60%),url(images/hero-bg-trim2.jpg) 22% center/auto 100% no-repeat no-repeat,var(--navy)}
-@media (max-width:640px){.lhero{background:linear-gradient(180deg,rgb(10 29 56/.66),rgb(10 29 56/.86)),url(images/hero-bg-trim2.jpg) 48% 30%/cover no-repeat,var(--navy)}}
+.lhero{background:linear-gradient(90deg,rgb(10 29 56/.84) 0%,rgb(10 29 56/.64) 45%,rgb(10 29 56/.5) 100%),radial-gradient(1200px 500px at 85% -10%,rgb(27 74 154/.55) 0%,transparent 60%),url(hero-bg-trim2.jpg) 22% center/auto 100% no-repeat no-repeat,var(--navy)}
+@media (max-width:640px){.lhero{background:linear-gradient(180deg,rgb(10 29 56/.66),rgb(10 29 56/.86)),url(hero-bg-trim2.jpg) 48% 30%/cover no-repeat,var(--navy)}}
 .lhero h1,.lhero .sub{text-shadow:0 2px 14px rgb(5 14 30/.55)}
 .lhero .sub{color:#e8eef7}.lhero .cap{color:#c9d6e8;text-shadow:0 1px 8px rgb(5 14 30/.7)}
 
