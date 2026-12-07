@@ -308,3 +308,5 @@ h1,h2,.prf blockquote,.carehead h2{font-family:Fraunces,Georgia,serif!important;
 
 .marq a{color:inherit;text-decoration:none}.marq a:hover{text-decoration:underline}
 .meetg img{object-position:50% 12%}@media (max-width:640px){.meetg img{aspect-ratio:4/5}}
+.bamob{display:none}
+@media(max-width:860px){.herocmp{display:none}.bamob{display:block}}
