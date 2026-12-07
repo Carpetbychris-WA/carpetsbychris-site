@@ -311,3 +311,17 @@ h1,h2,.prf blockquote,.carehead h2{font-family:Fraunces,Georgia,serif!important;
 .bamob{display:none}
 @media(max-width:860px){.herocmp{display:none}.bamob{display:block}}
 .callalt{margin-top:16px;font-size:17px}.callalt a{font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.lbar{position:relative}
+.lmenu>summary{list-style:none;display:flex;align-items:center;gap:8px;color:#fff;font-weight:700;font-size:15px;padding:9px 14px;border:1px solid rgb(255 255 255/.35);border-radius:10px;cursor:pointer;min-height:42px}
+.lmenu>summary::-webkit-details-marker{display:none}
+.lmenu>summary:hover{background:rgb(255 255 255/.1)}
+.lmenu .hb{display:grid;gap:4px}.lmenu .hb i{display:block;width:18px;height:2px;background:currentColor;border-radius:2px}
+.lmp{position:absolute;right:max(5vw,16px);top:calc(100% + 6px);width:min(860px,calc(100vw - 32px));max-height:calc(100vh - 110px);overflow:auto;background:var(--card,#fff);color:var(--ink,#0a1d38);border:1px solid var(--line,#dde3ec);border-radius:14px;box-shadow:0 20px 48px rgb(0 0 0/.28);padding:22px 24px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 24px;z-index:60}
+.lmg h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--blue,#1f5fd1);margin:0 0 8px}
+.lmg ul{list-style:none;margin:0;padding:0}
+.lmg a{display:block;padding:6px 0;color:inherit;text-decoration:none;font-weight:600;font-size:15px}
+.lmg a:hover{color:var(--blue,#1f5fd1)}
+.lmcall{grid-column:1/-1;display:block;text-align:center;margin-top:10px;padding:12px;border-radius:10px;background:var(--gold,#ffb81c);color:#0a1d38;font-weight:800;text-decoration:none}
+@media(max-width:1000px){.lbar .gbtn{margin-left:auto}}
+@media(max-width:760px){.lmp{grid-template-columns:1fr;right:12px;left:12px;width:auto;padding:16px 18px}.lmg{border-bottom:1px solid var(--line,#dde3ec);padding-bottom:8px}.lmg a{padding:9px 0;font-size:16px}}
+@media(max-width:420px){.lmenu>summary{padding:9px 11px}.lmenu>summary{font-size:0;gap:0}.lmenu .hb i{width:20px}.lbar{gap:12px}}
