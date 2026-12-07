@@ -310,3 +310,4 @@ h1,h2,.prf blockquote,.carehead h2{font-family:Fraunces,Georgia,serif!important;
 .meetg img{object-position:50% 12%}@media (max-width:640px){.meetg img{aspect-ratio:4/5}}
 .bamob{display:none}
 @media(max-width:860px){.herocmp{display:none}.bamob{display:block}}
+.callalt{margin-top:16px;font-size:17px}.callalt a{font-weight:700;color:inherit;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
