@@ -325,3 +325,5 @@ h1,h2,.prf blockquote,.carehead h2{font-family:Fraunces,Georgia,serif!important;
 @media(max-width:1000px){.lbar .gbtn{margin-left:auto}}
 @media(max-width:760px){.lmp{grid-template-columns:1fr;right:12px;left:12px;width:auto;padding:16px 18px}.lmg{border-bottom:1px solid var(--line,#dde3ec);padding-bottom:8px}.lmg a{padding:9px 0;font-size:16px}}
 @media(max-width:420px){.lmenu>summary{padding:9px 11px}.lmenu>summary{font-size:0;gap:0}.lmenu .hb i{width:20px}.lbar{gap:12px}}
+.vrow>div.vid{flex:0 0 min(78vw,360px);scroll-snap-align:start}
+.vrow>div.vid.short{flex:0 0 min(46vw,200px);aspect-ratio:9/16}
