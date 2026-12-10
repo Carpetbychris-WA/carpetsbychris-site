@@ -31,3 +31,27 @@
 # Unrelated posts the old agency published (roofing in Maryland): gone for good
 /key-steps-for-roof-replacement-in-columbia-md   /  410
 /avoiding-common-roofing-mistakes-in-towson-md   /  410
+
+# Old service-area pages -> new city pages (from Search Console 404s)
+/service-area            /areas   301
+/service-area/           /areas   301
+/service-area/bellevue-wa   /carpet-repair-bellevue-wa   301
+/service-area/bothell-wa   /carpet-repair-bothell-wa   301
+/service-area/edmonds-wa   /carpet-repair-edmonds-wa   301
+/service-area/everett-wa   /carpet-repair-everett-wa   301
+/service-area/issaquah-wa   /carpet-repair-issaquah-wa   301
+/service-area/kent-wa   /carpet-repair-kent-wa   301
+/service-area/kirkland-wa   /carpet-repair-kirkland-wa   301
+/service-area/lynnwood-wa   /carpet-repair-lynnwood-wa   301
+/service-area/mill-creek-wa   /carpet-repair-mill-creek-wa   301
+/service-area/monroe-wa   /carpet-repair-monroe-wa   301
+/service-area/mukilteo-wa   /carpet-repair-mukilteo-wa   301
+/service-area/north-bend-wa   /carpet-repair-north-bend-wa   301
+/service-area/redmond-wa   /carpet-repair-redmond-wa   301
+/service-area/renton-wa   /carpet-repair-renton-wa   301
+/service-area/sammamish-wa   /carpet-repair-sammamish-wa   301
+/service-area/seattle-wa   /carpet-repair-seattle-wa   301
+/service-area/snoqualmie-wa   /carpet-repair-snoqualmie-wa   301
+/service-area/woodinville-wa   /carpet-repair-woodinville-wa   301
+/service-area/*          /areas   301
+/roofing                 /  410
