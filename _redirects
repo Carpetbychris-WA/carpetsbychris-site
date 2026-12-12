@@ -1,3 +1,6 @@
+# Unpublished blog drafts stay hidden
+/_drafts/*  /404  404!
+
 # Old site addresses -> new pages (permanent)
 /about-us                 /about                         301
 /our-process              /about                         301
