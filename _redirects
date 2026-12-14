@@ -2,6 +2,7 @@
 /_drafts/*  /404  404!
 
 # Old site addresses -> new pages (permanent)
+/index.php                /  301
 /about-us                 /about                         301
 /our-process              /about                         301
 /areas-we-serve           /areas                         301
